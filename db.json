@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "name": "sahil",
+      "email": "sayyadsahil124@gmail.com",
+      "age": 21,
+      "id": 1
+    },
+    {
+      "name": "saklen",
+      "email": "saklen124@gmail.com",
+      "age": 18,
+      "id": 2
+    },
+    {
+      "name": "Ruby furniture",
+      "email": "shivamkarande9005@gmail.com",
+      "age": 2,
+      "id": 3
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 4
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 5
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 6
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 7
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 8
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 9
+    },
+    {
+      "name": "",
+      "email": "",
+      "age": "",
+      "id": 10
+    },
+    {
+      "name": "ew",
+      "email": "efgereegetgeg.com@@",
+      "age": 21,
+      "id": 11
+    },
+    {
+      "name": "abc",
+      "email": "sayyadsahil124@gmail.com",
+      "age": 20,
+      "id": 12
+    }
+  ]
+}
